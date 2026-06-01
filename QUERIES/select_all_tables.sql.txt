@@ -1,0 +1,20 @@
+select * from agent;
+
+select * from property_type;
+
+select * from property;
+
+select * from buyer;
+
+select * from booking;
+
+select * from pro_payment;
+
+
+DESC AGENT;
+DESC PROPERTY_TYPE;
+DESC PROPERTY;
+DESC BUYER;
+DESC BOOKING;
+DESC PRO_PAYMENT;
+

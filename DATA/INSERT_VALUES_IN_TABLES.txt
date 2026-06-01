@@ -1,0 +1,88 @@
+1) INSERT_AGENT TABLE.
+
+INSERT INTO Agent VALUES
+(101,'Rahul Patil','9876543210','rahul@gmail.com',2.5),
+(102,'Amit Sharma','9876543211','amit@gmail.com',3.0),
+(103,'Sneha Joshi','9876543212','sneha@gmail.com',2.0),
+(104,'Kiran More','9876543213','kiran@gmail.com',2.5),
+(105,'Pooja Deshmukh','9876543214','pooja@gmail.com',2.2),
+(106,'Rakesh Singh','9876543215','rakesh@gmail.com',3.1),
+(107,'Neha Jain','9876543216','neha@gmail.com',2.8),
+(108,'Vikas Gupta','9876543217','vikas@gmail.com',2.4),
+(109,'Ajay Kumar','9876543218','ajay@gmail.com',2.9),
+(110,'Sonal Patil','9876543219','sonal@gmail.com',2.3);
+
+
+2)INSERT_BUYER.
+
+INSERT INTO Buyer VALUES
+(201,'Bhushan Bhoi','9876500001','Pune'),
+(202,'Rohan Gupta','9876500002','Mumbai'),
+(203,'Priya Singh','9876500003','Nashik'),
+(204,'Akash Patil','9876500004','Pune'),
+(205,'Sakshi Jain','9876500005','Nagpur'),
+(206,'Omkar More','9876500006','Kolhapur'),
+(207,'Pallavi Joshi','9876500007','Mumbai'),
+(208,'Yash Desai','9876500008','Pune'),
+(209,'Anjali Sharma','9876500009','Nashik'),
+(210,'Kunal Verma','9876500010','Thane');
+
+3) INSERT_PROPERT_TYPE.
+
+INSERT INTO Property_Type VALUES
+(1,'Apartment'),
+(2,'Villa'),
+(3,'Commercial'),
+(4,'Plot'),
+(5,'Farm House');
+
+4) INSERT_PROPERTY TABLE VALUE.
+
+INSERT INTO Property VALUES
+(301,'Green Residency','Pune',55000,1,101),
+(302,'Sky Villa','Mumbai',95000,2,102),
+(303,'Business Hub','Pune',85000,3,103),
+(304,'Sunshine Apartment','Nagpur',50000,1,104),
+(305,'Royal Villa','Nashik',75000,2,105),
+(306,'Tech Park','Mumbai',100000,3,106),
+(307,'Dream Plot','Pune',60000,4,107),
+(308,'Nature Farm','Satara',80000,5,108),
+(309,'Elite Residency','Thane',65000,1,109),
+(310,'Luxury Villa','Pune',98000,2,110),
+(311,'Commercial Plaza','Nagpur',92000,3,101),
+(312,'Future Plot','Kolhapur',58000,4,102),
+(313,'Green Farm House','Nashik',87000,5,103),
+(314,'City Apartment','Mumbai',70000,1,104),
+(315,'Mega Mall Space','Pune',99000,3,105);
+
+5) INSERT_BOOKING TABLE VALUE.
+
+INSERT INTO Booking VALUES
+(401,201,301,'2025-05-01'),
+(402,202,302,'2025-05-05'),
+(403,203,303,'2025-05-10'),
+(404,204,304,'2025-05-04'),
+(405,205,305,'2025-05-05'),
+(406,206,306,'2025-05-06'),
+(407,207,307,'2025-05-07'),
+(408,208,308,'2025-05-08'),
+(409,209,309,'2025-05-09'),
+(410,210,310,'2025-05-10'),
+(411,201,311,'2025-05-11'),
+(412,202,312,'2025-05-12');
+
+6) INSERT_PRO_PAYMENT TABLE VALUES.
+
+INSERT INTO Payment VALUES
+(501,401,50000,'2025-05-02'),
+(502,402,100000,'2025-05-06'),
+(503,403,95000,'2025-05-11'),
+(504,404,55000,'2025-05-04'),
+(505,405,85000,'2025-05-05'),
+(506,406,98000,'2025-05-06'),
+(507,407,60000,'2025-05-07'),
+(508,408,75000,'2025-05-08'),
+(509,409,65000,'2025-05-09'),
+(510,410,90000,'2025-05-10'),
+(511,411,99000,'2025-05-11'),
+(512,412,70000,'2025-05-12');

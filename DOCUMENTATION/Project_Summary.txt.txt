@@ -1,0 +1,40 @@
+PROJECT TITLE:
+Real Estate Management System
+
+DATABASE:
+RealEstateDB
+
+DESCRIPTION:
+The Real Estate Management System is a MySQL database project developed to manage property transactions, buyers, agents, bookings, and payments.
+
+OBJECTIVES:
+1. Manage property records.
+2. Store buyer information.
+3. Maintain agent details.
+4. Track property bookings.
+5. Manage payment transactions.
+
+TABLES:
+1. Agent
+2. Buyer
+3. Property_Type
+4. Property
+5. Booking
+6. Payment
+
+TOOLS USED:
+- MySQL
+- SQL
+- GitHub
+- VS Code
+
+FEATURES:
+- Primary Keys
+- Foreign Keys
+- Insert Operations
+- Update Operations
+- Select Queries
+- Relational Database Design
+
+AUTHOR:
+Bhushan Bhoi

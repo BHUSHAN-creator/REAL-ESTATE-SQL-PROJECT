@@ -1,0 +1,70 @@
+1)AGENT TABLE.
+
+CREATE TABLE Agent(
+    Agent_ID INT PRIMARY KEY,
+    Agent_Name VARCHAR(50),
+    Phone VARCHAR(15),
+    Email VARCHAR(50),
+    Commission_Percentage DECIMAL(5,2)
+);
+
+2) BUYER TABLE.
+
+CREATE TABLE Buyer(
+    Buyer_ID INT PRIMARY KEY,
+    Buyer_Name VARCHAR(50),
+    Phone VARCHAR(15),
+    City VARCHAR(30)
+);
+
+3) POPERTY_TYPE.
+
+CREATE TABLE Property_Type(
+    Type_ID INT PRIMARY KEY,
+    Type_Name VARCHAR(30)
+);
+
+4) PROPERTY.
+
+CREATE TABLE Property(
+    Property_ID INT PRIMARY KEY,
+    Property_Name VARCHAR(50),
+    Location VARCHAR(50),
+    Price DECIMAL(12,2),
+    Type_ID INT,
+    Agent_ID INT,
+    
+    FOREIGN KEY(Type_ID)
+    REFERENCES Property_Type(Type_ID),
+
+    FOREIGN KEY(Agent_ID)
+    REFERENCES Agent(Agent_ID)
+);
+
+5) BOOKING.
+
+CREATE TABLE Booking(
+    Booking_ID INT PRIMARY KEY,
+    Buyer_ID INT,
+    Property_ID INT,
+    Booking_Date DATE,
+
+    FOREIGN KEY(Buyer_ID)
+    REFERENCES Buyer(Buyer_ID),
+
+    FOREIGN KEY(Property_ID)
+    REFERENCES Property(Property_ID)
+);
+
+6) PRO_PAYMENT.
+
+CREATE TABLE Payment(
+    Payment_ID INT PRIMARY KEY,
+    Booking_ID INT,
+    Amount DECIMAL(12,2),
+    Payment_Date DATE,
+
+    FOREIGN KEY(Booking_ID)
+    REFERENCES Booking(Booking_ID)
+);
+

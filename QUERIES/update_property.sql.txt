@@ -1,0 +1,18 @@
+
+-- Property Table (Price Column)-- 
+
+UPDATE Property SET Price = 55000.00 WHERE Property_ID = 301;
+UPDATE Property SET Price = 95000.00 WHERE Property_ID = 302;
+UPDATE Property SET Price = 85000.00 WHERE Property_ID = 303;
+UPDATE Property SET Price = 50000.00 WHERE Property_ID = 304;
+UPDATE Property SET Price = 75000.00 WHERE Property_ID = 305;
+UPDATE Property SET Price = 100000.00 WHERE Property_ID = 306;
+UPDATE Property SET Price = 60000.00 WHERE Property_ID = 307;
+UPDATE Property SET Price = 80000.00 WHERE Property_ID = 308;
+UPDATE Property SET Price = 65000.00 WHERE Property_ID = 309;
+UPDATE Property SET Price = 98000.00 WHERE Property_ID = 310;
+UPDATE Property SET Price = 92000.00 WHERE Property_ID = 311;
+UPDATE Property SET Price = 58000.00 WHERE Property_ID = 312;
+UPDATE Property SET Price = 87000.00 WHERE Property_ID = 313;
+UPDATE Property SET Price = 70000.00 WHERE Property_ID = 314;
+UPDATE Property SET Price = 99000.00 WHERE Property_ID = 315;
